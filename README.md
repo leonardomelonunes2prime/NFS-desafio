@@ -56,7 +56,7 @@ Alinhamento com os 6 desenvolvedores para estabelecer que nenhuma feature avanç
 
 ## 2. Estratégia e Estrutura de Testes Smoke, Regressão e Exploratórios
 
-Smoke Test: Executado a cada build semanal interna. Focado exclusivamente nos fluxos críticos (ex: login, salvamento de progresso, compra na loja). Deve levar no máximo 30-40 minutos dos QAs.
+Smoke Test: Executado a cada build semanal interna. Focado exclusivamente nos fluxos críticos (ex: login, salvamento de progresso). Deve levar no máximo 30-40 minutos dos QAs.
 
 Regressão: Focada no período pré-freeze. Inicialmente baseada em um checklist estruturado das funcionalidades principais do trimestre, expandindo conforme novas features são entregues.
 
