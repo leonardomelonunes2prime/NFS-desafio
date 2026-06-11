@@ -12,26 +12,24 @@ O time trabalha com um modelo de entregas contínuas internas, com builds semana
 
 Os dados dos últimos dois meses mostram: 
 
-● 28 bugs críticos encontrados após freeze 
-● 9 bugs críticos escaparam para produção no último release 
-● 40% dos bugs são encontrados tardiamente (próximo ao release) 
-● Tempo médio de correção: 3 dias 
+● 28 bugs críticos encontrados após freeze; 
+● 9 bugs críticos escaparam para produção no último release; 
+● 40% dos bugs são encontrados tardiamente (próximo ao release); 
+● Tempo médio de correção: 3 dias. 
 
 Estrutura do time:  
 
-● 2 QAs juniores 
-● 6 desenvolvedores 
-● Não existe uma suíte de regressão estruturada 
-● Os testes atuais são majoritariamente exploratórios e reativos 
+● 2 QAs juniores; 
+● 6 desenvolvedores; 
+● Não existe uma suíte de regressão estruturada;
+● Os testes atuais são majoritariamente exploratórios e reativos.
 
 Restrições: 
 
-● Você não pode reduzir a cadência de entregas. 
-● Você pode priorizar no máximo 3 iniciativas nas próximas 2 semanas. 
-● O time de desenvolvimento está resistente a mudanças que impactem velocidade. 
+● Você não pode reduzir a cadência de entregas; 
+● Você pode priorizar no máximo 3 iniciativas nas próximas 2 semanas; 
+● O time de desenvolvimento está resistente a mudanças que impactem velocidade;
 ● Não há orçamento imediato para ferramentas pagas sem que seja feito prova de conceito. Seu papel é melhorar a qualidade do 
-
-
 produto sem comprometer significativamente a velocidade de entrega. Justifique suas decisões. 
 
 
