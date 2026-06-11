@@ -12,24 +12,26 @@ O time trabalha com um modelo de entregas contínuas internas, com builds semana
 
 Os dados dos últimos dois meses mostram: 
 
-● 28 bugs críticos encontrados após freeze; 
-● 9 bugs críticos escaparam para produção no último release; 
-● 40% dos bugs são encontrados tardiamente (próximo ao release); 
+● 28 bugs críticos encontrados após freeze;   
+● 9 bugs críticos escaparam para produção no último release;   
+● 40% dos bugs são encontrados tardiamente (próximo ao release);   
 ● Tempo médio de correção: 3 dias. 
 
 Estrutura do time:  
 
-● 2 QAs juniores; 
-● 6 desenvolvedores; 
-● Não existe uma suíte de regressão estruturada;
-● Os testes atuais são majoritariamente exploratórios e reativos.
+● 2 QAs juniores;   
+● 6 desenvolvedores;  
+● Não existe uma suíte de regressão estruturada;  
+● Os testes atuais são majoritariamente exploratórios e reativos.  
 
 Restrições: 
 
-● Você não pode reduzir a cadência de entregas; 
-● Você pode priorizar no máximo 3 iniciativas nas próximas 2 semanas; 
-● O time de desenvolvimento está resistente a mudanças que impactem velocidade;
-● Não há orçamento imediato para ferramentas pagas sem que seja feito prova de conceito. Seu papel é melhorar a qualidade do 
+● Você não pode reduzir a cadência de entregas;   
+● Você pode priorizar no máximo 3 iniciativas nas próximas 2 semanas;   
+● O time de desenvolvimento está resistente a mudanças que impactem velocidade;  
+● Não há orçamento imediato para ferramentas pagas sem que seja feito prova de conceito. 
+  
+Seu papel é melhorar a qualidade do 
 produto sem comprometer significativamente a velocidade de entrega. Justifique suas decisões. 
 
 
@@ -93,17 +95,17 @@ O QA atuará de forma contínua e não mais como uma "fase final" de checkout.
 
 Atividades do QA Lead (Estratégico)
 
-Negociar e sustentar os novos processos (Definição de pronto (DoD)/ Pronto para desenvolver (DoR) ) com os devs, mitigando a resistência a mudanças;
-Modelar a estratégia macro de testes e estruturar os templates de planos de teste e métricas(Ferramentas Gherking + BDD + DORA Metrics);
-Avaliar capacidade e limite de WIP do time;
+Negociar e sustentar os novos processos (Definição de pronto (DoD)/ Pronto para desenvolver (DoR) ) com os devs, mitigando a resistência a mudanças;  
+Modelar a estratégia macro de testes e estruturar os templates de planos de teste e métricas(Ferramentas Gherking + BDD + DORA Metrics);  
+Avaliar capacidade e limite de WIP do time;  
 Blindar o time júnior de cobranças externas diretas, atuando como facilitador;
 
 
 O que Delegar (para os 2 QAs Juniores)
 
 Execução diária/semanal dos Smoke Tests criados e testes funcionais das histórias;
-Escrita dos casos de teste baseados nos refinamentos;
-Condução das sessões de testes exploratórios direcionados;
+Escrita dos casos de teste baseados nos refinamentos;  
+Condução das sessões de testes exploratórios direcionados;  
 Abertura e acompanhamento de bugs detalhados (com logs, passos e comportamento esperado).
 
 
@@ -111,14 +113,14 @@ Abertura e acompanhamento de bugs detalhados (com logs, passos e comportamento e
 
 Proposta: Programa de Mentoria Prática e Guilda de Qualidade.
 
-Semanas 1 a 4 focada em estruturação e definição de processo: Treinar os QAs juniores em técnicas de design de testes para que elevem seus critérios de regressão focadas em games;
-Capacitar ao uso de uma ferramenta/framework gratuita para gerenciamento dos teste cases (Muitas de mercado ja conta com IA para acelerar);
-Criar um template padrão para criação de bugs com clareza para reduzir o tempo de correção;
-Mentoria e encorajamento do TESTADOR vs QA, mostrar que o QA que participa desde o inicio e aplica shift-left consegue obter mais valor na esteira e não só na etapa final como um testador.
+Semanas 1 a 4 focada em estruturação e definição de processo: Treinar os QAs juniores em técnicas de design de testes para que elevem seus critérios de regressão focadas em games; 
+Capacitar ao uso de uma ferramenta/framework gratuita para gerenciamento dos teste cases (Muitas de mercado ja conta com IA para acelerar);  
+Criar um template padrão para criação de bugs com clareza para reduzir o tempo de correção;  
+Mentoria e encorajamento do TESTADOR vs QA, mostrar que o QA que participa desde o inicio e aplica shift-left consegue obter mais valor na esteira e não só na etapa final como um testador.  
 
 
-Semanas 5 a 8 Focada na introdução técnica e PoC de automações): Iniciar uma Prova de Conceito (PoC) com uma ferramenta de automação gratuita/open-source (ex: uma ferramenta de teste de API ou framework leve) para validar os principais testes que se repetem com frequencia;
-Observabilidade: Capacitação básica em leitura de logs do servidor/engine do jogo para relatórios mais técnicos;
+Semanas 5 a 8 Focada na introdução técnica e PoC de automações): Iniciar uma Prova de Conceito (PoC) com uma ferramenta de automação gratuita/open-source (ex: uma ferramenta de teste de API ou framework leve) para validar os principais testes que se repetem com frequencia;   
+Observabilidade: Capacitação básica em leitura de logs do servidor/engine do jogo para relatórios mais técnicos;  
 Introduzir a primeiros code reviews, aprendendo assim a arquitetura proposta e descobrindo talentos.
 
 ## 7. Gestão de Crise e Tomada de Decisão
